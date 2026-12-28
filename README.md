@@ -189,8 +189,8 @@ principle:       clarity in code, discipline in architecture, reliability in pro
     <img src="https://img.shields.io/badge/GitHub-Joakoooooooooooool-000000?style=for-the-badge&amp;labelColor=141414&amp;logo=github&amp;logoColor=FFFFFF" alt="GitHub Joakoooooooooooool">
   </a>
   &nbsp;&nbsp;
-  <a href="mailto:juacotamayo7@gmail.com">
-    <img src="https://img.shields.io/badge/Email-juacotamayo7%40gmail.com-000000?style=for-the-badge&amp;labelColor=141414&amp;logo=gmail&amp;logoColor=FFFFFF" alt="Email juacotamayo7@gmail.com">
+  <a href="mailto:joacotamayo7@gmail.com">
+    <img src="https://img.shields.io/badge/Email-joacotamayo7%40gmail.com-000000?style=for-the-badge&amp;labelColor=141414&amp;logo=gmail&amp;logoColor=FFFFFF" alt="Email joacotamayo7@gmail.com">
   </a>
 </div>
 
